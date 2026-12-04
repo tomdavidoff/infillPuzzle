@@ -1,0 +1,21 @@
+permits: 1349 
+Key: <side, product, r1Era>
+      side   product  r1Era     N
+    <char>    <char> <lgcl> <int>
+ 1:   East    duplex  FALSE   302
+ 2:   East    duplex   TRUE   108
+ 3:   East multiplex   TRUE    74
+ 4:   East    single  FALSE   334
+ 5:   East    single   TRUE    43
+ 6:   West    duplex  FALSE    75
+ 7:   West    duplex   TRUE    93
+ 8:   West multiplex   TRUE    31
+ 9:   West    single  FALSE   251
+10:   West    single   TRUE    38
+Key: <side, post>
+     side   post  minN  medN
+   <char> <lgcl> <int> <num>
+1:   East  FALSE     8    29
+2:   East   TRUE     7    14
+3:   West  FALSE     9    15
+4:   West   TRUE     8    15
