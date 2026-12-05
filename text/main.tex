@@ -44,13 +44,14 @@ density'' housing types in formerly single-family-only residential zones. This
 housing might take the form of additional density that does not dramatically
 change the urban fabric, such as accessory dwelling units (Vancouver's laneway
 homes) or ``multiplex'' structures with a range of two to six homes on single
-lot, or more noticeable changes in urban form in the missing-middle's densest
-form such as row and townhouses or three- to four-storey apartment buildings.
-As has been emphasized, e.g. by \textcite{bruecknerSingh} and
-\textcite{HsiehMoretti}, restrictive zoning causes deadweight loss most where
-real estate is most valuable. It is thus natural to expect that the option to
-densify urban land would be exercised most commonly in the neighborhoods where
-land and structure prices per unit are highest.\footnote{In fact, we collectively asserted as much in a forecasting exercise \textcite{SSMUH}.}
+lot, or more noticeable changes in urban form such as row and townhouses or
+three- to four-storey apartment buildings. As has been emphasized, e.g. by
+\textcite{bruecknerSingh} and \textcite{HsiehMoretti}, restrictive zoning
+causes deadweight loss most where real estate is most valuable. It is thus
+natural to expect that the option to densify urban land would be exercised most
+commonly in the neighborhoods where land and structure prices per unit are
+highest.\footnote{In fact, we collectively asserted as much in a forecasting
+exercise \textcite{SSMUH}.}
 
 Recent empirical studies have documented that infill housing is, in fact, less
 prevalent in the most expensive neighbourhoods within jurisdictions that have
@@ -116,8 +117,7 @@ greatest where land values are highest. Consistent with our model, duplex
 takeup was much greater on the cheaper East Side than the West Side under the initial reform. For
 example among single family and duplex redevelopments, in \ewPreYear, \ewDupEastPreYear\% of
 redevelopment projects on 33' lots on the East Side were duplexes. On the West
-Side it was \ewDupWestPreYear\%. After the 2023 reform an addition effect to duplex
-development, the shares have grown and converged to \ewDupEastPost\% on the East Side and
+Side it was \ewDupWestPreYear\%. After the 2023 reform meant that duplexes represented ``addition'' to the main structure relative to single family, among homes not redeveloped into multiplexes, the duplex shares have grown and converged to \ewDupEastPost\% on the East Side and
 \ewDupWestPost\% on the West Side.
 
 \section{\label{sec:lit}Related Literature}
@@ -383,11 +383,11 @@ We consider permits for calendar years 2019 through 2022 to be in the initial ``
 
 This deletion of the interstitial year 2023 raises our point estimates by roughly 20\% relative to assuming that January - September 2023 are in the duplex regime. Statistical significance results are mostly unchanged by the assumption, however whether zero is in the confidence intervals proposed by \textcite{RambachanRoth2023} implemented in R with the HonestDiD package is sensitive to the assumption. Given the single family anomaly in 2023 and its consistency as a reaction to the signals contained in the January report, we believe it is appropriate to treat 2023 as a transition year, but the assumption has some consequence.\footnote{As noted by \textcite{SanghoonDaryl}, there is a long-standing trend towards equalization of prices between East and West. That rationalizes the trend in the regressions, but we also considered whether 2023 represents a break in the trend. There is some evidence that 2022 represents a break in the relationship between single family prices and pre-2018 price per square foot. However, whether 2023 decisions would respond to 2023 or 2022 conditions is not clear to us, and changes in relative prices across neighbourhoods are endogenous to builder decisions made under the reform. The dearth of new single family homes on the East Side, for example, might contribute to further compression in single family prices.}
 
-Figure \ref{fig:eventStudyPpsf} plots by calendar year the regression coefficient of census-tract log price per square foot among 2012-2018 single family home sales in a linear probability model for duplex choice among issued permits for single family homes or duplexes on 33' lots. There is a clear pre-trend only if 2023 is treated as a post-reform R1 year. That said, while 2022's (normalized to zero) coefficient is more negative than 2019's, there is a nearly significant jump from 2021 to 2022.
+Figure \ref{fig:eventStudyPpsfQuarterly} plots by quarter the regression coefficient of census-tract log price per square foot among 2012-2018 single family home sales in a linear probability model for duplex choice among issued permits for single family homes or duplexes on 33' lots. Notably, these coefficients are mostly negative between the introduction of duplexes and become positive after the R1 reforms. There is not a clear pre-trend as 2022, q4 (forced to zero), has a more negative coefficient than the initial duplex quarter of 2019, q1. However, a generally positive trend is seen between 2020 and 2022, consistent with convergence in pricing (we would expect reversion of coefficients towards zero as the pre-2018 West Side premium trends towards zero).
 
 \begin{figure}
-	\caption{\label{fig:eventStudyPpsf}Event study of duplex choice on 33' lots now zoned R1, by year of permit application. Coefficients are from a linear probability model of duplex choice on log price per square foot in the census tract of the lot, with 2022 as the reference year. 95\% confidence intervals are shown. 2023 is plotted between dashed lines.}
-	\includegraphics[width=\textwidth]{eventStudyPpsf.png}
+	\caption{\label{fig:eventStudyPpsfQuarterly}Event study of duplex choice on 33' lots now zoned R1, by year of permit application. Coefficients are from a linear probability model of duplex choice on log price per square foot in the census tract of the lot, with 2022 as the reference year. 95\% confidence intervals are shown. 2023 is plotted between dashed lines.}
+	\includegraphics[width=\textwidth]{eventStudyPpsfQuarterly.png}
 \end{figure}
 
 \subsection{Regression analysis}
@@ -443,11 +443,11 @@ A placebo test on RT zones (the original location of duplexes), which did not ha
 
 \section{\label{sec:conclusion}Conclusion}
 
-A fairly general model of housing density choice by a developer suggests competing effects in the spatial allocation of infill housing. The opportunity to divide the same space into more units will be more valuable where willingness to pay for incremental square footage is less. Classical monocentric city models of residential sorting with limited density choice suggest this will be in relatively inexpensive areas. On the other hand, if building more units is associated with the relaxation of binding floor area constraints, infill should be relatively likely in higher quality locations where land is more expensive.
+A fairly general model of housing density choice by a developer suggests competing effects in the spatial allocation of infill housing. The opportunity to divide the same space into more units (``division'') will be more valuable where willingness to pay for incremental square footage is less. Classical monocentric city models of residential sorting with limited density choice suggest this will be in relatively inexpensive areas. On the other hand, if building more units is associated with the relaxation of binding floor area constraints (``addition''), infill should be relatively likely in higher quality locations where land is more expensive.
 
 Data from Vancouver support all three of these predictions. The elasticity of home prices with respect to size measured in two different ways is highly correlated with average price per square foot across neighbourhoods. The choice to build a new duplex rather than a single family home was highly sorted into the relatively inexpensive East side when zoning was division only. 
 
-A caveat to results is that there was an upward movement in the West Side share in 2022, before the 2023 reform. The year 2023 also featured convergence, although that may be explained by a rush to complete single family homes in advance of the enactment of their FSR reduction. 
+A caveat to results is that there was an upward movement in the West Side share in part of the period before the 2023 reform. The year 2023 also featured convergence, although that may be explained by a rush to complete single family homes in advance of the enactment of their FSR reduction. 
 \printbibliography[heading=bibintoc]
 
 

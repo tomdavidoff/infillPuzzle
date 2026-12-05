@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.27 (TeX Live 2025) (preloaded format=pdflatex 2025.3.8)  23 NOV 2026 21:33
+This is pdfTeX, Version 3.141592653-2.6-1.40.27 (TeX Live 2025) (preloaded format=pdflatex 2025.3.8)  4 DEC 2026 20:17
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -594,14 +594,14 @@ LaTeX Warning: Float too large for page by 2.49608pt on input line 373.
 [18 <./multiplexShareByWidth.png>]
 
 [19 <./permitTrends.png>]
-<eventStudyPpsf.png, id=83, 542.025pt x 346.896pt>
-File: eventStudyPpsf.png Graphic file (type png)
-<use eventStudyPpsf.png>
-Package pdftex.def Info: eventStudyPpsf.png  used on input line 390.
+<eventStudyPpsfQuarterly.png, id=83, 542.025pt x 346.896pt>
+File: eventStudyPpsfQuarterly.png Graphic file (type png)
+<use eventStudyPpsfQuarterly.png>
+Package pdftex.def Info: eventStudyPpsfQuarterly.png  used on input line 390.
 (pdftex.def)             Requested size: 469.75502pt x 300.65375pt.
 
 
-[20 <./eventStudyPpsf.png>]
+[20 <./eventStudyPpsfQuarterly.png>]
 
 [21] (./shareDiDTable.tex) (./shareDiDElasTable.tex)
 Overfull \hbox (1.95438pt too wide) in paragraph at lines 2--416
@@ -676,19 +676,15 @@ L3 programming layer <2025-01-18>
 
 LaTeX Warning: There were undefined references.
 
-
-Package biblatex Warning: Please rerun LaTeX.
-(biblatex)                Page breaks have changed.
-
 Package logreq Info: Writing requests to 'main.run.xml'.
 \openout1 = `main.run.xml'.
 
  ) 
 Here is how much of TeX's memory you used:
- 12017 strings out of 473190
- 225652 string characters out of 5715801
- 1059617 words of memory out of 5000000
- 35124 multiletter control sequences out of 15000+600000
+ 12019 strings out of 473190
+ 225748 string characters out of 5715801
+ 1059661 words of memory out of 5000000
+ 35126 multiletter control sequences out of 15000+600000
  567793 words of font info for 67 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  66i,11n,81p,1793b,1654s stack positions out of 10000i,1000n,20000p,200000b,200000s
@@ -711,7 +707,7 @@ e/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy8.pfb></usr/local/texlive/
 25/texmf-dist/fonts/type1/public/cm-super/sfrm0700.pfb></usr/local/texlive/2025
 /texmf-dist/fonts/type1/public/cm-super/sfrm1000.pfb></usr/local/texlive/2025/t
 exmf-dist/fonts/type1/public/cm-super/sfrm1200.pfb>
-Output written on main.pdf (30 pages, 3138911 bytes).
+Output written on main.pdf (30 pages, 3166920 bytes).
 PDF statistics:
  202 PDF objects out of 1000 (max. 8388607)
  125 compressed objects within 2 object streams
