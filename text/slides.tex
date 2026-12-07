@@ -70,6 +70,10 @@
 				\item Duplexes and triplexes in Seattle (Huang et al, 2023)
 				\item Portland's Residential Infill Project (RIP) (Dong and Hansz, 2019)
 			\end{itemize}
+		\item Also true in Edmonton, Toronto
+			\begin{itemize}
+				\item Partly a CMHC rental insurance issue
+			\end{itemize}
 	\end{itemize}
 \end{frame}
 
@@ -144,23 +148,64 @@ for higher density redevelopment if it were enabled.\end{tiny}
 \end{frame}
 
 \begin{frame}
-	\frametitle{General model}
-	\begin{itemize} 
-		\item $U\left(\underbrace{y-p\left(\theta,\bar{S},{N}\right)}_{\text{numeraire}},\underbrace{\theta}_{\text{location}},\underbrace{\frac{\bar{S}}{N}}_{\text{size}},N\right)$
-		\item Single crossing in $\theta$ with enough separability
-		\item Standard urban model: choice over size complicates this
-		\item For $S$, $N$ fixed by zoning, rich get better locations
-		\item Open city, boundary $\theta^{*}$ separates high/low $y$.
-		\item Higher $\theta$ is better location
-		\item $\theta^{*}$ rises with $N$ 
-		\item $\theta^{*}$ falls with $S$
-		\item Assuming both types are in the city
+	\frametitle{Model of developer choice}
+	\begin{itemize}
+		\item $F(N)$ corner solution of allowable FSR for $N$ units
+
+		\item $p(N,\theta)$ sale price per square foot, $\theta$ location
+		\item $c(N)$ average price per square foot (location-invariant?!)
+		\item $\sigma_{\epsilon_{iN}}$ builder-specific T1EV shock
 	\end{itemize}
+	\begin{equation}
+		\label{eq:profit}
+		\pi\left(N,\theta\right) = F(N)x\left(N,\theta\right) + \sigma\epsilon_{iN},
+	\end{equation}
+	\begin{equation}
+		\label{eq:x}
+		x(N,\theta) = p(N,\theta) - c(N).
+	\end{equation}
 \end{frame}
+
+\begin{frame}
+	\frametitle{Comparative statics exercise\\Value of building one more unit}
+	\begin{footnotesize}
+	\begin{align*}
+		\label{eq:Delta}
+		\Delta(N,\theta) = & \left[F(N+1)-F(N)\right]x(N,\theta) + F(N+1)\left[x(N+1,\theta)-x(N,\theta)\right] \\ & + \sigma\left[\epsilon_{iN+1}-\epsilon_{N}\right].\\
+		\label{eq:compStatic}
+		\frac{\partial \Delta(N,\theta)}{\partial \theta}  = &   \underbrace{\left[F(N+1)-F(N)\right]\frac{\partial x(N,\theta)}{\partial \theta}}_{\text{Addition effect}} \\ & + \underbrace{F(N+1)\left[\frac{\partial x(N+1,\theta)}{\partial \theta}-\frac{\partial x(N,\theta)}{\partial \theta}\right]}_{\text{Division effect}}.
+	\end{align*}
+	\end{footnotesize}
+\end{frame}
+
 
 \begin{frame}
 	\frametitle{Theoretical ambiguity in a graph}
 	\pgfimage[width=\textwidth]{bidRentModel.png}
+\end{frame}
+
+
+\begin{frame}
+	\frametitle{Pure division example with ambiguity}
+	\begin{itemize}
+		\item Utility: $U = \theta + 3 - N + \log(y-p(N,\theta))$.
+		\item Location quality $\theta$:
+			\begin{itemize}
+				\item 2 (West Side), 1 (East Side)
+				\item Linearity doesn't lose generality
+			\end{itemize}
+		\item Number of units utility $3-N$ 
+			\begin{itemize} 
+				\item linear simplification of size, privacy 
+				\item 2 duplex, 1 single
+			\end{itemize}
+		\item Outside option $U = k+\log(y-p_{0})$
+		\item 2 income types 
+		\item Can get duplexes nowhere, East only, West only, both
+		\item Example: $y \in \left\{3,10\right\}, k=3, p_{0}=2.5$: duplexes East only
+		\item Example: $y \in \left\{10\right\}, k=2, p_{0}=1$, duplexes West only
+		\item Empirical question where pure division goes
+	\end{itemize}
 \end{frame}
 
 
@@ -711,3 +756,20 @@ elasticity & 1.00 & 0.58 & 0.36 & 0.29 \\
 \end{frame}
 
 \end{document}
+
+\begin{frame}
+	\frametitle{General model}
+	\begin{itemize} 
+		\item $U\left(\underbrace{y-p\left(\theta,\bar{S},{N}\right)}_{\text{numeraire}},\underbrace{\theta}_{\text{location}},\underbrace{\frac{\bar{S}}{N}}_{\text{size}},N\right)$
+		\item Single crossing in $\theta$ with enough separability
+		\item Standard urban model: choice over size complicates this
+		\item For $S$, $N$ fixed by zoning, rich get better locations
+		\item Open city, boundary $\theta^{*}$ separates high/low $y$.
+		\item Higher $\theta$ is better location
+		\item $\theta^{*}$ rises with $N$ 
+		\item $\theta^{*}$ falls with $S$
+		\item Assuming both types are in the city
+	\end{itemize}
+\end{frame}
+
+
