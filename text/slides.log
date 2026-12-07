@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.27 (TeX Live 2025) (preloaded format=pdflatex 2025.3.8)  4 JUN 2026 11:59
+This is pdfTeX, Version 3.141592653-2.6-1.40.27 (TeX Live 2025) (preloaded format=pdflatex 2025.3.8)  6 DEC 2026 17:23
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -1287,10 +1287,6 @@ Overfull \vbox (44.55656pt too high) detected at line 21
 [1
 
 {/usr/local/texlive/2025/texmf-var/fonts/map/pdftex/updmap/pdftex.map}]
-Overfull \vbox (6.46263pt too high) detected at line 46
- []
-
-
 
 [2
 
@@ -1304,7 +1300,7 @@ Overfull \vbox (6.46263pt too high) detected at line 46
 [4
 
 ]
-Overfull \vbox (8.37967pt too high) detected at line 91
+Overfull \vbox (8.37967pt too high) detected at line 93
  []
 
 
@@ -1312,7 +1308,7 @@ Overfull \vbox (8.37967pt too high) detected at line 91
 [5
 
 ]
-Overfull \vbox (26.8673pt too high) detected at line 122
+Overfull \vbox (26.8673pt too high) detected at line 124
  []
 
 
@@ -1320,19 +1316,19 @@ Overfull \vbox (26.8673pt too high) detected at line 122
 [6
 
 ]
-LaTeX Font Info:    Trying to load font information for U+msa on input line 142
+LaTeX Font Info:    Trying to load font information for U+msa on input line 144
 .
  (/usr/local/texlive/2025/texmf-dist/tex/latex/amsfonts/umsa.fd
 File: umsa.fd 2013/01/14 v3.01 AMS symbols A
 )
-LaTeX Font Info:    Trying to load font information for U+msb on input line 142
+LaTeX Font Info:    Trying to load font information for U+msb on input line 144
 .
 
 (/usr/local/texlive/2025/texmf-dist/tex/latex/amsfonts/umsb.fd
 File: umsb.fd 2013/01/14 v3.01 AMS symbols B
 )
 LaTeX Font Info:    Trying to load font information for OT1+mathkerncmss on inp
-ut line 142.
+ut line 144.
 
 (/usr/local/texlive/2025/texmf-dist/tex/latex/sansmathaccent/ot1mathkerncmss.fd
 File: ot1mathkerncmss.fd 2020/01/31 Fontinst v1.933 font definitions for OT1/ma
@@ -1346,7 +1342,7 @@ thkerncmss.
 [8
 
 ]
-Overfull \vbox (18.7215pt too high) detected at line 162
+Overfull \vbox (18.7215pt too high) detected at line 164
  []
 
 
@@ -1354,7 +1350,7 @@ Overfull \vbox (18.7215pt too high) detected at line 162
 [9
 
  <./bidRentModel.png>] (./ppsfElasticityByType.tex)
-Overfull \vbox (27.48503pt too high) detected at line 170
+Overfull \vbox (27.48503pt too high) detected at line 172
  []
 
 
@@ -1362,7 +1358,7 @@ Overfull \vbox (27.48503pt too high) detected at line 170
 [10
 
 ]
-Overfull \vbox (3.05293pt too high) detected at line 183
+Overfull \vbox (3.05293pt too high) detected at line 185
  []
 
 
@@ -1374,7 +1370,7 @@ Overfull \vbox (3.05293pt too high) detected at line 183
 [12
 
 ]
-Overfull \hbox (61.45703pt too wide) in paragraph at lines 209--209
+Overfull \hbox (61.45703pt too wide) in paragraph at lines 211--211
 [][]  
  []
 
@@ -1391,10 +1387,10 @@ Overfull \hbox (61.45703pt too wide) in paragraph at lines 209--209
 File: surface_slope_duplexPremium33.png Graphic file (type png)
 <use surface_slope_duplexPremium33.png>
 Package pdftex.def Info: surface_slope_duplexPremium33.png  used on input line 
-221.
+223.
 (pdftex.def)             Requested size: 276.559pt x 241.97704pt.
 
-Overfull \vbox (46.33104pt too high) detected at line 221
+Overfull \vbox (46.33104pt too high) detected at line 223
  []
 
 
@@ -1423,11 +1419,11 @@ Package logreq Info: Writing requests to 'slides.run.xml'.
 
  ) 
 Here is how much of TeX's memory you used:
- 32632 strings out of 473190
- 657536 string characters out of 5715801
- 1440498 words of memory out of 5000000
- 55260 multiletter control sequences out of 15000+600000
- 575914 words of font info for 96 fonts, out of 8000000 for 9000
+ 32633 strings out of 473190
+ 657563 string characters out of 5715801
+ 1441471 words of memory out of 5000000
+ 55261 multiletter control sequences out of 15000+600000
+ 576270 words of font info for 97 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  128i,13n,123p,1873b,1403s stack positions out of 10000i,1000n,20000p,200000b,200000s
 
@@ -1457,7 +1453,7 @@ live/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy8.pfb></usr/local/texli
 ve/2025/texmf-dist/fonts/type1/public/cm-super/sfss0900.pfb></usr/local/texlive
 /2025/texmf-dist/fonts/type1/public/cm-super/sfss1000.pfb></usr/local/texlive/2
 025/texmf-dist/fonts/type1/public/cm-super/sfss1095.pfb>
-Output written on slides.pdf (15 pages, 5744439 bytes).
+Output written on slides.pdf (15 pages, 5744526 bytes).
 PDF statistics:
  218 PDF objects out of 1000 (max. 8388607)
  143 compressed objects within 2 object streams
