@@ -47,15 +47,31 @@
 	\end{block}
 \end{frame}
 
+\begin{frame}
+	\frametitle{Addition effect\\ With a lot of help from zoning}
+	\pgfimage[height=0.8\textheight]{aerialWiki}
+\end{frame}
+
+
+\begin{frame}
+	\frametitle{Division effect in Vancouver\\ Duplex-era examples: Dunbar  vs less rich Refrew\\Division effect with expected (cherry-picked?) sign}
+	\pgfimage[width=1.2\textwidth]{dunbarHastings}
+\end{frame}
  
 \begin{frame}
 	\frametitle{Roadmap}
 	\begin{itemize}
 		\item Budding literature on infill upzoning takeup sorting
-		\item Model of sorting with relaxation of initial zoning
-		\item Pure ``division'' duplex zoning in Vancouver
-		\item Mixed empirical support for the model
-		\item A few words about Minneapolis and Portland
+		\item Model of choice of how many units to build
+		\item Citywide duplex zoning reforms in Vancouver
+			\begin{itemize}
+				\item Quasi experiment
+				\item Initial period: division only (duplex should go East)
+				\item Subsequent reform: relatively more addition (duplex should go relatively West)
+			\end{itemize}
+		\item Diff-in-diff: \\ \texttt{logit duplex postSubsequent*preReformPrice i.tract i.year}
+		\item Empirical support for the model with caveats
+		\item A bit about Edmonton and Toronto
 	\end{itemize}
 \end{frame}
 
@@ -97,16 +113,24 @@ for higher density redevelopment if it were enabled.\end{tiny}
 \end{frame}
 
 \begin{frame}
+	\frametitle{Big picture: Vancouver upzoning timeline}
+	\begin{itemize}
+		\item Historically ``RS'' zones were single family detached only
+		\item 1980s-2004: basement suites permitted citywide
+		\item 2009: laneway homes permitted on single family lots
+		\item Sept 2018: duplexes allowed throughout R zones
+		\item 2023: multiplexes allowed
+	\end{itemize}
+\end{frame}
+
+\begin{frame}
 	\frametitle{Upzonings in Vancouver}
 	\begin{itemize}
-		\item Predominant Zoning: R1-1 now, used to be several R zones
-		\item Baseline was single family detached homes
-		\item 1980s-2004: Basement suites permitted citywide 
 		\item 2009: laneway homes permitted in single family homes
-			\begin{itemize}
-				\item Add square feet, but must be rented, lose garage space
-				\item Laneway allowed .16-.25 FSR
-			\end{itemize}
+		\begin{itemize}
+			\item Add square feet, but must be rented, lose garage space
+			\item Laneway allowed .16-.25 FSR
+		\end{itemize}
 		\item Sept 2018: duplexes allowable throughout R zones
 			\begin{itemize}
 				\item No extra square feet (FSR .6-.7), but can sell 2 vs 1 home
@@ -123,6 +147,7 @@ for higher density redevelopment if it were enabled.\end{tiny}
 				\item FSR goes from .7 to 1.0
 				\item Hence more division, more addition than duplex
 				\item Also: single family down to .6 FSR, .7 for duplex
+				\item \dots So duplex relatively addition compared to 2018-2023
 			\end{itemize}
 	\end{itemize}
 \end{frame}
@@ -167,26 +192,18 @@ for higher density redevelopment if it were enabled.\end{tiny}
 \end{frame}
 
 \begin{frame}
-	\frametitle{Comparative statics exercise\\Value of building one more unit}
-	\begin{footnotesize}
-	\begin{align*}
+	\frametitle{Comparative statics exercise\\Value of building one more unit\\Effect of location quality on incremental profit}
+	\begin{align}
 		\label{eq:Delta}
-		\Delta(N,\theta) = & \left[F(N+1)-F(N)\right]x(N,\theta) + F(N+1)\left[x(N+1,\theta)-x(N,\theta)\right] \\ & + \sigma\left[\epsilon_{iN+1}-\epsilon_{N}\right].\\
+		\Delta(N,\theta) = & \left[F(N+1)-F(N)\right]x(N,\theta) + \\\notag & F(N+1)\left[x(N+1,\theta)-x(N,\theta)\right] + \sigma\left[\epsilon_{iN+1}-\epsilon_{N}\right].\\
 		\label{eq:compStatic}
-		\frac{\partial \Delta(N,\theta)}{\partial \theta}  = &   \underbrace{\left[F(N+1)-F(N)\right]\frac{\partial x(N,\theta)}{\partial \theta}}_{\text{Addition effect}} \\ & + \underbrace{F(N+1)\left[\frac{\partial x(N+1,\theta)}{\partial \theta}-\frac{\partial x(N,\theta)}{\partial \theta}\right]}_{\text{Division effect}}.
-	\end{align*}
-	\end{footnotesize}
+		\frac{\partial \Delta(N,\theta)}{\partial \theta}  = &   \underbrace{\left[F(N+1)-F(N)\right]\frac{\partial x(N,\theta)}{\partial \theta}}_{\text{Addition effect: must be positive}} \\ & + \underbrace{F(N+1)\left[\frac{\partial x(N+1,\theta)}{\partial \theta}-\frac{\partial x(N,\theta)}{\partial \theta}\right]}_{\text{Division effect, ``likely'' negative}}.
+	\end{align}
 \end{frame}
 
 
 \begin{frame}
-	\frametitle{Theoretical ambiguity in a graph}
-	\pgfimage[width=\textwidth]{bidRentModel.png}
-\end{frame}
-
-
-\begin{frame}
-	\frametitle{Pure division example with ambiguity}
+	\frametitle{Pure division effect example with ambiguity}
 	\begin{itemize}
 		\item Utility: $U = \theta + 3 - N + \log(y-p(N,\theta))$.
 		\item Location quality $\theta$:
@@ -208,6 +225,10 @@ for higher density redevelopment if it were enabled.\end{tiny}
 	\end{itemize}
 \end{frame}
 
+\begin{frame}
+	\frametitle{Theoretical ambiguity in a graph\\High types outbid low conditional on housing type}
+	\pgfimage[width=\textwidth]{bidRentModel.png}
+\end{frame}
 
 \begin{frame}
 	\frametitle{City of Vancouver unit regressions by type: zoning binds!\\Single, Duplex, condo (unconstrained!)}
@@ -248,11 +269,6 @@ for higher density redevelopment if it were enabled.\end{tiny}
 				\item Plausible to us that industry would act as if identical
 			\end{itemize}
 	\end{itemize}
-\end{frame}
-
-\begin{frame}
-	\frametitle{Duplex-era examples: Dunbar  vs less rich Hastings-Sunrise}
-	\pgfimage[width=1.2\textwidth]{dunbarHastings}
 \end{frame}
 
 \begin{frame}
