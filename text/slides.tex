@@ -45,8 +45,8 @@
 	\end{block}
 	\begin{block}{Resolution}
 		\begin{itemize}
-			\item Missing middle \emph{addition} of space, yes puzzle
-			\item But a lot of infill upzoning is ``division''
+			\item \emph{addition} of infill space in worse locations is a puzzle
+			\item But a lot of infill upzoning is \emph{division}
 				\begin{itemize}
 					\item Same space, more units
 					\item Plausibly more valuable in poorer areas 
@@ -63,12 +63,11 @@
 	\pgfimage[height=0.8\textheight]{aerialWiki}
 \end{frame}
 
-
 \begin{frame}
-	\frametitle{Division effect in Vancouver\\ Duplex-era examples: Dunbar  vs less rich Refrew\\Division effect with expected (cherry-picked?) sign}
+	\frametitle{Division effect in Vancouver\\ Duplex-era examples: Dunbar  vs less rich Renfrew\\Division effect with expected (cherry-picked?) sign}
 	\pgfimage[width=1.2\textwidth]{dunbarHastings}
 \end{frame}
- 
+
 \begin{frame}
 	\frametitle{Roadmap}
 	\begin{itemize}
@@ -81,13 +80,30 @@
 				\item Subsequent reform: relatively more addition \\(duplex should go relatively West)
 			\end{itemize}
 		\item TWFE Diff-in-diff: \\ \texttt{logit duplex postSubsequent*preReformPrice}
-		\item Empirical support for the model with HonestDiD caveat
+		\item Empirical support for sorting prediction and reform effect
 		\item A bit about Edmonton and Toronto
 	\end{itemize}
 \end{frame}
 
 \begin{frame}
-	\frametitle{Literature}
+	\frametitle{Zoning deadweight loss greatest in best locations}
+	\begin{itemize}
+		\item Glaeser and Gyourko (2003) and Brueckner and Singh (2008): compare marginal price to cost /sqft
+		\item Cities' natural shape: tallest, densest use closest to downtown
+		\item For structure MC = price, need a very tall building downtown
+		\item For land and structure  bang-for-buck equality,\\ need low density in suburbs
+		\item Policy guidance re: upzoning to improve affordability: \\\begin{tiny} The model in this report identifies the lots most ripe for redevelopment under
+the specified density scenarios, where the gains for converting from the existing single family properties are highest, as the size of the wedge. Consistent
+with the basic model in urban economics, these are areas where land values
+for single family lots are highest. In Metro Vancouver, the City of Vancouver
+(especially its west side), the North Shore, Richmond and Burnaby stand
+out. These results correspond well with expectations that high amenity areas closest in to the metropolitan centre would receive the greatest attention
+for higher density redevelopment if it were enabled.\end{tiny}
+\end{itemize}
+\end{frame}
+
+\begin{frame}
+	\frametitle{Infill upzoning commonly exploited in cheaper neighborhoods}
 	\begin{itemize}
 		\item Ma: high-income households less harmed by large home mandates
 		\item Studies showing negative sorting of infill takeup:
@@ -103,106 +119,6 @@
 			\end{itemize}
 	\end{itemize}
 \end{frame}
-
-\begin{frame}
-	\frametitle{Zoning deadweight loss greatest in best locations}
-	\begin{itemize}
-		\item Glaeser and Gyourko (2003) and Brueckner and Singh (2008): compare marginal price to cost /sqft
-		\item Cities' natural shape: tallest, densest use closest to downtown
-		\item For structure MC = price, need a very tall building downtown
-		\item For land and structure  bang-for-buck equality,\\ need low density in suburbs
-		\item Policy guidance re: upzoning to improve affordability: \\\begin{tiny} The model in this report identifies the lots most ripe for redevelopment under
-the specified density scenarios, where the gains for converting from the exist-
-ing single family properties are highest, as the size of the wedge. Consistent
-with the basic model in urban economics, these are areas where land values
-for single family lots are highest. In Metro Vancouver, the City of Vancouver
-(especially its west side), the North Shore, Richmond and Burnaby stand
-out. These results correspond well with expectations that high amenity ar-
-eas closest in to the metropolitan centre would receive the greatest attention
-for higher density redevelopment if it were enabled.\end{tiny}
-\end{itemize}
-\end{frame}
-
-\begin{frame}
-	\frametitle{Big picture: Vancouver upzoning timeline}
-	\begin{itemize}
-		\item Historically ``RS'' zones were single family detached only
-		\item 1980s-2004: basement suites permitted citywide
-		\item 2009: laneway homes permitted on single family lots
-		\begin{itemize}
-			\item Add square feet, but must be rented, lose garage space
-			\item Laneway adds .16-.25 FSR
-				\begin{itemize}
-					\item FSR is Canadian for FAR
-				\end{itemize}
-		\end{itemize}
-		\item Sept 2018: duplexes allowed throughout R zones
-		\item 2023: multiplexes allowed in now unified R1 zones
-	\end{itemize}
-\end{frame}
-
-\begin{frame}
-	\frametitle{Background on Vancouver submarket prices\\``Flight from quality'' after 2016}
-	\pgfimage[height=.8\textwidth]{creaSegment}
-\end{frame}
-
-\begin{frame}
-	\frametitle{East/West single family index convergence\\Source: Greater Vancouver Realtors Benchmarks}
-	\pgfimage[height=.6\textwidth]{gvrBenchmarkEastWest}
-\end{frame}
-
-\begin{frame}
-	\frametitle{Upzonings in Vancouver}
-	\begin{itemize}
-		\item Sept 2018: duplexes allowable throughout R zones
-			\begin{itemize}
-				\item No extra square feet (FSR .6-.7), but can sell 2 vs 1 home
-				\item Generally \emph{can't} add a laneway
-				\item Hence division and weakly \emph{negative} addition 
-					\begin{itemize}
-						\item Division of \emph{sellable} space
-						\item Duplexes less often suited, \\not a clear ``affordability'' win
-					\end{itemize}
-			\end{itemize}
-		\item 2023: multiplexes allowed
-			\begin{itemize}
-				\item 4-6 units permitted depending on lot size
-					\begin{itemize}
-						\item Much more attractive on wider lots
-						\item Roughly 50\% of Vancouver lots 33' standard
-					\end{itemize}
-				\item FSR goes from .7 to 1.0
-				\item Hence more division, more addition than duplex
-				\item Also: single family down to .6 FSR, .7 for duplex
-				\item \dots So duplex relatively addition compared to 2018-2023
-			\end{itemize}
-	\end{itemize}
-\end{frame}
-
-\begin{frame}
-	\frametitle{Diff in diff logic}
-	\begin{itemize}
-		\item 2019-2023: Duplexes division only
-			\begin{itemize}
-				\item Expect negative corr(price, duplex choice)
-			\end{itemize}
-		\item Oct 2023 - present: duplexes now relatively addition
-			\begin{itemize}
-				\item Expect less negative corr(price, duplex choice)
-				\item \textbf{Conditional on single or duplex}
-				\item Want to treat multiplex as irrelevant alternative
-					\begin{itemize}
-						\item Hard to sign corr(multiplex, price)
-						\item More addition, more division
-					\end{itemize}
-			\end{itemize}
-		\item Jan-Sept 2023: Donut hole for estimation
-			\begin{itemize}
-				\item Last chance to build .7 FSR single family
-			\end{itemize}
-	\end{itemize}
-\end{frame}
-
 
 \begin{frame}
 	\frametitle{Theoretical claim}
@@ -246,7 +162,7 @@ for higher density redevelopment if it were enabled.\end{tiny}
 	\frametitle{Comparative statics exercise\\Value of building one more unit\\Effect of location quality on incremental profit}
 	\begin{align}
 		\label{eq:Delta}
-		\Delta(N,\theta) = & \left[F(N+1)-F(N)\right]x(N,\theta) + \\\notag & F(N+1)\left[x(N+1,\theta)-x(N,\theta)\right] + \sigma\left[\epsilon_{iN+1}-\epsilon_{N}\right].\\
+		\Delta(N,\theta) = & \left[F(N+1)-F(N)\right]x(N,\theta) + \\\notag & F(N+1)\left[x(N+1,\theta)-x(N,\theta)\right] + \sigma\left[\epsilon_{iN+1}-\epsilon_{iN}\right].\\
 		\label{eq:compStatic}
 		\frac{\partial \Delta(N,\theta)}{\partial \theta}  = &   \underbrace{\left[F(N+1)-F(N)\right]\frac{\partial x(N,\theta)}{\partial \theta}}_{\text{Addition effect: must be positive}} \\ & + \underbrace{F(N+1)\left[\frac{\partial x(N+1,\theta)}{\partial \theta}-\frac{\partial x(N,\theta)}{\partial \theta}\right]}_{\text{Division effect, ``likely'' negative}}.
 	\end{align}
@@ -255,7 +171,6 @@ for higher density redevelopment if it were enabled.\end{tiny}
 	Pr(\Delta(N,\theta) > 0) = \Lambda\left(\frac{\Delta(N,\theta)}{\sigma}\right),
 \end{equation}
 \end{frame}
-
 
 \begin{frame}
 	\frametitle{Pure division effect example with ambiguity}
@@ -281,8 +196,78 @@ for higher density redevelopment if it were enabled.\end{tiny}
 \end{frame}
 
 \begin{frame}
-	\frametitle{Theoretical ambiguity in a graph\\High types outbid low conditional on housing type}
+	\frametitle{Theoretical ambiguity in a graph\\High types outbid low for $\theta$ conditional on housing type}
 	\pgfimage[width=\textwidth]{bidRentModel.png}
+\end{frame}
+
+\begin{frame}
+	\frametitle{Big picture: Vancouver upzoning timeline}
+	\begin{itemize}
+		\item Historically ``RS'' zones were single family detached only
+		\item 1980s-2004: basement suites permitted citywide
+		\item 2009: laneway homes permitted on single family lots
+		\begin{itemize}
+			\item Add square feet, but must be rented, lose garage space
+			\item Laneway adds .16-.25 FSR
+				\begin{itemize}
+					\item FSR is Canadian for FAR
+				\end{itemize}
+		\end{itemize}
+		\item Sept 2018: duplexes allowed throughout R zones
+		\item 2023: multiplexes allowed in now unified R1 zones
+	\end{itemize}
+\end{frame}
+
+\begin{frame}
+	\frametitle{Upzonings in Vancouver}
+	\begin{itemize}
+		\item Sept 2018: duplexes allowable throughout R zones
+			\begin{itemize}
+				\item No extra square feet (FSR .6-.7), but can sell 2 vs 1 home
+				\item Generally \emph{can't} add a laneway
+				\item Hence division and weakly \emph{negative} addition 
+					\begin{itemize}
+						\item Division of \emph{sellable} space
+						\item Duplexes less often suited, \\not a clear ``affordability'' win
+					\end{itemize}
+			\end{itemize}
+		\item 2023: multiplexes allowed
+			\begin{itemize}
+				\item 4-6 units permitted depending on lot size
+					\begin{itemize}
+						\item Much more attractive on wider lots
+						\item Roughly 40\% of Vancouver lots 33' standard
+					\end{itemize}
+				\item FSR goes from .7 to 1.0
+				\item Hence more division, more addition than duplex
+				\item Also: single family down to .6 FSR, .7 for duplex
+				\item \dots So duplex relatively addition compared to 2018-2023
+			\end{itemize}
+	\end{itemize}
+\end{frame}
+
+\begin{frame}
+	\frametitle{Diff in diff logic}
+	\begin{itemize}
+		\item 2019-2023: Duplexes division only
+			\begin{itemize}
+				\item Expect negative corr(price, duplex choice)
+			\end{itemize}
+		\item Oct 2023 - present: duplexes now relatively addition
+			\begin{itemize}
+				\item Expect less negative corr(price, duplex choice)
+				\item \textbf{Conditional on single or duplex}
+				\item Want to treat multiplex as irrelevant alternative
+					\begin{itemize}
+						\item Hard to sign corr(multiplex, price)
+						\item More addition, more division
+					\end{itemize}
+			\end{itemize}
+		\item Jan-Sept 2023: Donut hole for estimation
+			\begin{itemize}
+				\item Last chance to build .7 FSR single family
+			\end{itemize}
+	\end{itemize}
 \end{frame}
 
 \begin{frame}
@@ -293,10 +278,9 @@ for higher density redevelopment if it were enabled.\end{tiny}
 	Subject & Data Source & Coverage/Use \\
 	\hline \hline
 	Building Permits by  & City of Vancouver & 2019-2025 \\
-	 &  & 2024-2025 (laneway, duplex, and multiplex era)\\
 	 Zoning & City of Vancouver & Current R1-1 zones  \\
 	 Transactions & B.C. Assessment & 2012-2018 baselines \\
-	 Home and lot Characteristics & B.C. Assessment & 2018 hedonics\\
+	 Home, lot Characteristics & B.C. Assessment & 2018 hedonics\\
 	\hline
 	\end{tabular}
 	\end{footnotesize}
@@ -327,14 +311,6 @@ Duplex, R1-1 era & 112 & 0.75 & 0.05 & 0.51 & 0.94 \\
 \end{tabular}
 \end{frame}
 
-
-\begin{frame}
-	\frametitle{Price elasticity with respect to unit size\\(1) Single, (2) Duplex, (3) Condo\\1. Doesn't it have to be 1.0 by profit max? No. Zoning}
-	\begin{footnotesize}
-		\input{ppsfElasticityByType.tex}
-	\end{footnotesize}
-\end{frame}
-
 \begin{frame}
 	\frametitle{Clarification on corner solutions}
 	\begin{itemize}
@@ -351,11 +327,16 @@ Duplex, R1-1 era & 112 & 0.75 & 0.05 & 0.51 & 0.94 \\
 \end{frame}
 
 \begin{frame}
-	\frametitle{Focus on 33-foot-wide lots: high share, IIA plausible\\Multiplex share of permits post-October 2023 in R1-1}
-	\pgfimage[width=\textwidth]{multiplexShareByWidth}
+	\frametitle{Price elasticity wrt unit sq ft, Greater Vancouver 2016-2024, (1) Single, (2) Duplex, (3) Condo\\Doesn't it have to be 1.0 by profit max? No. Zoning}
+	\begin{footnotesize}
+		\input{ppsfElasticityByType.tex}
+	\end{footnotesize}
 \end{frame}
 
-
+\begin{frame}
+	\frametitle{Focus on 33-foot-wide lots: high share, IIA relatively plausible\\Multiplex share of permits post-October 2023 in R1-1}
+	\pgfimage[width=\textwidth]{multiplexShareByWidth}
+\end{frame}
 
 \begin{frame}
 	\frametitle{Exercise: correlation price level and size elasticity}
@@ -383,8 +364,8 @@ Duplex, R1-1 era & 112 & 0.75 & 0.05 & 0.51 & 0.94 \\
 \end{frame}
 
 \begin{frame}
-	\frametitle{Ppsf and elasticity by tract, grey=West Side}
-	\pgfimage[width=.8\textwidth]{elasPpsfTract.png}
+	\frametitle{Price/sqft and elasticity by tract, grey=West Side}
+	\pgfimage[width=.9\textwidth]{elasPpsfTract.png}
 \end{frame}
 
 \begin{frame}
@@ -424,6 +405,15 @@ Post 2023 (Oct--Dec) & 8 & 12 & 60 & 12 & 16 & 57 \\
 	\end{tiny}
 \end{frame}
 
+\begin{frame}
+	\frametitle{Background on Vancouver submarket prices\\``Flight from quality'' after 2016}
+	\pgfimage[height=.6\textwidth]{creaSegment}
+\end{frame}
+
+\begin{frame}
+	\frametitle{East/West single family index convergence\\Source: Greater Vancouver Realtors Benchmarks\\Does not accelerate in post-multiplex era}
+	\pgfimage[height=.6\textwidth]{gvrBenchmarkEastWestRatio}
+\end{frame}
 
 \begin{frame}
 	\frametitle{Event study: dashed lines announcement/council vote in 2023\\Vertical axis: coefficient of tract log ppsf residual on duplex share of duplex and single permits}
@@ -458,6 +448,33 @@ Post 2023 (Oct--Dec) & 8 & 12 & 60 & 12 & 16 & 57 \\
 \end{frame}
 
 \begin{frame}
+	\frametitle{Policy speculation}
+	\begin{itemize}
+		\item Missing middle is missing for a reason
+		\item Incumbent utility plausibly \emph{convex} in permitted density
+			\begin{itemize}
+				\item Status quo great
+				\item Moderate densification
+					\begin{itemize}
+						\item Messes up amenity
+						\item Adds little option value
+					\end{itemize}
+				\item Conditional on sell out want more
+			\end{itemize}
+		\item Maybe most efficient to upzone affluent areas:
+			\begin{itemize}
+				\item Sequentially for infrastructure rationalization
+				\item Dramatically or not at all
+			\end{itemize}
+	\end{itemize}
+\end{frame}
+
+\appendix
+\begin{frame}
+	\begin{center}\Large Appendix: bonus material\end{center}
+\end{frame}
+
+\begin{frame}
 	\frametitle{A few words on Edmonton and Toronto}
 	\begin{itemize}
 		\item Negative sorting in both cities
@@ -482,27 +499,10 @@ Post 2023 (Oct--Dec) & 8 & 12 & 60 & 12 & 16 & 57 \\
 \end{frame}
 
 \begin{frame}
-	\frametitle{Policy speculation}
-	\begin{itemize}
-		\item Missing middle is missing for a reason
-		\item Incumbent utility plausibly \emph{convex} in permitted density
-			\begin{itemize}
-				\item Status quo great
-				\item Moderate densification
-					\begin{itemize}
-						\item Messes up amenity
-						\item Adds little option value
-					\end{itemize}
-				\item Conditional on sell out want more
-			\end{itemize}
-		\item Maybe most efficient to upzone affluent areas:
-			\begin{itemize}
-				\item Sequentially for infrastructure rationalization
-				\item Dramatically or not at all
-			\end{itemize}
-	\end{itemize}
+\frametitle{50 foot lots: never duplex on West Side\\Multiplex converging}
+	(note: ``True'' is East Side)
+	\pgfimage[width=.85\textwidth]{permitSharesByYearAndLotWidth50.png}
 \end{frame}
-
 
 \end{document}
 
