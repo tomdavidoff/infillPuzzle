@@ -13,6 +13,17 @@
 % Apply it to the frame title background and text
 \setbeamercolor{frametitle}{bg=saudergreen, fg=white}
 
+\input{duplexStock2018}
+\input{institutionalFacts}
+\input{multiplexLotWidth}
+\input{ppsf33}
+\input{permitTrends}
+\input{elasPremium}
+\input{lotElas}
+\input{shareDiD}
+\input{logitDiD}
+\input{sqftPrePost}
+
 
 \begin{document}
 
@@ -67,10 +78,10 @@
 			\begin{itemize}
 				\item Quasi experiment
 				\item Initial period: division only (duplex should go East)
-				\item Subsequent reform: relatively more addition (duplex should go relatively West)
+				\item Subsequent reform: relatively more addition \\(duplex should go relatively West)
 			\end{itemize}
-		\item Diff-in-diff: \\ \texttt{logit duplex postSubsequent*preReformPrice i.tract i.year}
-		\item Empirical support for the model with caveats
+		\item TWFE Diff-in-diff: \\ \texttt{logit duplex postSubsequent*preReformPrice}
+		\item Empirical support for the model with HonestDiD caveat
 		\item A bit about Edmonton and Toronto
 	\end{itemize}
 \end{frame}
@@ -118,24 +129,30 @@ for higher density redevelopment if it were enabled.\end{tiny}
 		\item Historically ``RS'' zones were single family detached only
 		\item 1980s-2004: basement suites permitted citywide
 		\item 2009: laneway homes permitted on single family lots
+		\begin{itemize}
+			\item Add square feet, but must be rented, lose garage space
+			\item Laneway adds .16-.25 FSR
+				\begin{itemize}
+					\item FSR is Canadian for FAR
+				\end{itemize}
+		\end{itemize}
 		\item Sept 2018: duplexes allowed throughout R zones
-		\item 2023: multiplexes allowed
+		\item 2023: multiplexes allowed in now unified R1 zones
 	\end{itemize}
 \end{frame}
 
 \begin{frame}
 	\frametitle{Upzonings in Vancouver}
 	\begin{itemize}
-		\item 2009: laneway homes permitted in single family homes
-		\begin{itemize}
-			\item Add square feet, but must be rented, lose garage space
-			\item Laneway allowed .16-.25 FSR
-		\end{itemize}
 		\item Sept 2018: duplexes allowable throughout R zones
 			\begin{itemize}
 				\item No extra square feet (FSR .6-.7), but can sell 2 vs 1 home
 				\item Generally \emph{can't} add a laneway
 				\item Hence division and weakly \emph{negative} addition 
+					\begin{itemize}
+						\item Division of \emph{sellable} space
+						\item Duplexes less often suited, \\not a clear ``affordability'' win
+					\end{itemize}
 			\end{itemize}
 		\item 2023: multiplexes allowed
 			\begin{itemize}
@@ -148,6 +165,30 @@ for higher density redevelopment if it were enabled.\end{tiny}
 				\item Hence more division, more addition than duplex
 				\item Also: single family down to .6 FSR, .7 for duplex
 				\item \dots So duplex relatively addition compared to 2018-2023
+			\end{itemize}
+	\end{itemize}
+\end{frame}
+
+\begin{frame}
+	\frametitle{Diff in diff logic}
+	\begin{itemize}
+		\item 2019-2023: Duplexes division only
+			\begin{itemize}
+				\item Expect negative corr(price, duplex choice)
+			\end{itemize}
+		\item Oct 2023 - present: duplexes now relatively addition
+			\begin{itemize}
+				\item Expect less negative corr(price, duplex choice)
+				\item \textbf{Conditional on single or duplex}
+				\item Want to treat multiplex as irrelevant alternative
+					\begin{itemize}
+						\item Hard to sign corr(multiplex, price)
+						\item More addition, more division
+					\end{itemize}
+			\end{itemize}
+		\item Jan-Sept 2023: Donut hole for estimation
+			\begin{itemize}
+				\item Last chance to build .7 FSR single family
 			\end{itemize}
 	\end{itemize}
 \end{frame}
@@ -199,6 +240,10 @@ for higher density redevelopment if it were enabled.\end{tiny}
 		\label{eq:compStatic}
 		\frac{\partial \Delta(N,\theta)}{\partial \theta}  = &   \underbrace{\left[F(N+1)-F(N)\right]\frac{\partial x(N,\theta)}{\partial \theta}}_{\text{Addition effect: must be positive}} \\ & + \underbrace{F(N+1)\left[\frac{\partial x(N+1,\theta)}{\partial \theta}-\frac{\partial x(N,\theta)}{\partial \theta}\right]}_{\text{Division effect, ``likely'' negative}}.
 	\end{align}
+	Suggests logit with time-varying $\theta$ effect reflecting changing $\frac{\text{addition}}{\text{division}}$
+\begin{equation}
+	Pr(\Delta(N,\theta) > 0) = \Lambda\left(\frac{\Delta(N,\theta)}{\sigma}\right),
+\end{equation}
 \end{frame}
 
 
@@ -231,34 +276,235 @@ for higher density redevelopment if it were enabled.\end{tiny}
 \end{frame}
 
 \begin{frame}
-	\frametitle{City of Vancouver unit regressions by type: zoning binds!\\Single, Duplex, condo (unconstrained!)}
+	\frametitle{Vancouver Data Sources}
+	\begin{footnotesize}
+	\begin{tabular}{lll}
+	\hline
+	Subject & Data Source & Coverage/Use \\
+	\hline \hline
+	Building Permits by  & City of Vancouver & 2019-2025 (laneway and duplex era)\\
+	 &  & 2024-2025 (laneway, duplex, and multiplex era)\\
+	 Zoning & City of Vancouver & Current R1-1 zones  \\
+	 Transactions & B.C. Assessment & 2012-2018 for baseline price and elasticities \\
+	 Home and lot Characteristics & B.C. Assessment & 2018 hedonics\\
+	\hline
+	\end{tabular}
+	\end{footnotesize}
+\end{frame}
+
+\begin{frame}
+	\frametitle{Summary statistics for variables from B.C. Assessment, City of Vancouver Permits, and derived}
+	\begin{tiny}
+	\input{sumStats}
+\end{tiny}
+\end{frame}
+
+\begin{frame}
+	\frametitle{FSR constraints bind mostly}
+
+% generated by scripts/sumStats.R; do not edit
+\begin{tabular}{lrrrrr}
+\hline
+Variable & N & Mean & SD & Min & Max \\
+\hline
+\hline
+\multicolumn{6}{l}{\expandafter\def\csname @currentlabel\endcsname{E}\label{sumStats:fsr}\textit{E. Realized FSR of completed new builds}} \\
+Single family, duplex era & 426 & 0.70 & 0.05 & 0.37 & 0.84 \\
+Duplex, duplex era & 263 & 0.73 & 0.05 & 0.53 & 0.93 \\
+Single family, R1-1 era & 43 & 0.63 & 0.06 & 0.57 & 0.85 \\
+Duplex, R1-1 era & 112 & 0.75 & 0.05 & 0.51 & 0.94 \\
+\hline
+\end{tabular}
+\end{frame}
+
+
+\begin{frame}
+	\frametitle{Price elasticity with respect to unit size\\(1) Single, (2) Duplex, (3) Condo\\1. Doesn't it have to be 1.0 by profit max? No. Zoning}
 	\begin{footnotesize}
 		\input{ppsfElasticityByType.tex}
 	\end{footnotesize}
 \end{frame}
 
 \begin{frame}
-\frametitle{Is it true that $p_{s\theta}>0$ ?}
+	\frametitle{Clarification on corner solutions}
 	\begin{itemize}
-		\item BCA Single Family sales 2023-2024, Metro Vancouver
-		\item Observation: a neighbourhood
-		\item Elasticity $<-1$ means $p_{s}<0$, $>0$ means want lot assembly
+		\item Price per sq ft $>>$ cost per square foot
 			\begin{itemize}
-				\item Both implausible
+				\item Addition would be profitable, max FSR
+			\end{itemize}
+		\item Units are too big, profitable to subdivide
+			\begin{itemize}
+				\item Up to costs of splitting
+				\item On average across nbhds
 			\end{itemize}
 	\end{itemize}
-	\pgfimage[width=.8\textwidth]{ppsfElasticitysingleMetroRecent}
 \end{frame}
+
+\begin{frame}
+	\frametitle{Focus on 33-foot-wide lots: high share, IIA plausible\\Multiplex share of permits post-October 2023 in R1-1}
+	\pgfimage[width=\textwidth]{multiplexShareByWidth}
+\end{frame}
+
+
+
+\begin{frame}
+	\frametitle{Exercise: correlation price level and size elasticity}
+	\begin{block}{PPSF: mean hedonic residual by tract}
+\begin{equation}
+	\label{eq:ppsfHedonic}
+	\log \text{ppsf}_{ijt} = \alpha + \sum_{t}\beta_{t}I_{t} + \sum_{e}\delta_{e}I_{e} + \sum_{j}\gamma_{j}I_{j} + u_{ijt}
+\end{equation}
+\end{block}
+\begin{itemize}
+	\item Effective age e control has no effect on estimates
+\end{itemize}
+	\begin{block}{Tract-specific elasticity of price wrt size}
+
+	\begin{itemize}
+  \item \textbf{Two measures:}
+	  \begin{itemize}
+	    \item price wrt main-unit square feet, among 33' lots
+	    \item price wrt lot size, among relatively newly built homes
+	  \item \textbf{Specification:} tract-specific \eqref{eq:ppsfHedonic} with log size added.
+	  \item \textbf{Sample:} Same \ppsfFirstYear{} to \duplexCouncilMonth{} \ppsfLastYear{} single family sales throughout, lots now zoned R1, 33' only except lot elasticity.
+	\end{itemize}
+  \end{itemize}
+\end{block}
+\end{frame}
+
+\begin{frame}
+	\frametitle{Ppsf and elasticity by tract, grey=West Side}
+	\pgfimage[width=.8\textwidth]{elasPpsfTract.png}
+\end{frame}
+
+\begin{frame}
+	\frametitle{Tract-level elasticities support negative division effect\\Note elasticity poorly measured\\Note need to allow for spatial correlation}
+	\begin{tiny}
+	\input{elasLotCor}
+	\end{tiny}
+\end{frame}
+
+\begin{frame}
+	\frametitle{New build and high cost quantile permits on 33' lots}
+	\pgfimage[width=.6\textwidth]{permitTrends.png}
+\end{frame}
+
+\begin{frame}
+	\frametitle{East vs West event study\\Seeming pre-trend}
+	\begin{tiny}
+
+\begin{tabular}{lrrrrrr}
+\hline
+ & \multicolumn{3}{c}{West Side} & \multicolumn{3}{c}{East Side} \\
+Application period & Single & Duplex & Duplex \% & Single & Duplex & Duplex \% \\
+\hline
+2019 & 57 & 3 & 5 & 75 & 24 & 24 \\
+2020 & 37 & 10 & 21 & 45 & 39 & 46 \\
+2021 & 82 & 25 & 23 & 111 & 122 & 52 \\
+2022 & 39 & 20 & 34 & 60 & 84 & 58 \\
+\hline
+Announcement 2023 (Jan--Sep) & 32 & 15 & 32 & 35 & 33 & 49 \\
+Post 2023 (Oct--Dec) & 8 & 12 & 60 & 12 & 16 & 57 \\
+\hline
+2024 & 12 & 36 & 75 & 19 & 59 & 76 \\
+2025 & 22 & 45 & 67 & 18 & 29 & 62 \\
+2026 (Jan--Sep) & 10 & 16 & 62 & 8 & 19 & 70 \\
+\hline
+\end{tabular}
+	\end{tiny}
+\end{frame}
+
+
+\begin{frame}
+	\frametitle{Event study: dashed lines announcement/council vote in 2023\\Vertical axis: coefficient of tract log ppsf residual on duplex share of duplex and single permits}
+	\pgfimage[width=.8\textwidth]{eventStudyPpsfQuarterly.png}
+\end{frame}
+
+\begin{frame}
+	\frametitle{Lot-level results \\Price effect more positive after addition effect introduced}
+	\begin{tiny}
+	\input{logitDiDTable}\\
+	Note: Clustered standard errors in round, Conley in square.
+	\end{tiny}
+\end{frame}
+
+\begin{frame}
+	\frametitle{Area shares: coefficient smaller locally around donut hole\\But including price $\times$ trend does not affect results}
+	\begin{tiny}
+	\input{shareDiDTable}
+	\end{tiny}
+\end{frame}
+
+\begin{frame}
+	\frametitle{Summary of Vancouver Results}
+	\begin{itemize}
+		\item Empirical positive price, elasticity correlation 
+			\begin{itemize}
+				\item Suggests division effect can explain negative infill sorting
+			\end{itemize}
+		\item Negative sorting when duplexes are division only
+		\item Less negative sorting when duplexes are addition and division
+	\end{itemize}
+\end{frame}
+
+\begin{frame}
+	\frametitle{A few words on Edmonton and Toronto}
+	\begin{itemize}
+		\item Negative sorting in both cities
+		\item Almost all multiplexes there are 5+ unit rental
+		\item CMHC greatly subsidizes multiunit rental
+		\item Cap rates generally fall in price level
+		\item So CMHC-charged income sorting division effect
+		\item Why not sixplex rentals in Vancouver?
+			\begin{itemize}
+				\item Very low cap rates/small builder appetite?
+				\item Recently weakened market
+			\end{itemize}
+	\end{itemize}
+\end{frame}
+
+\begin{frame}
+	\pgfimage[width=.8\textwidth]{edmontonPermitMap}
+\end{frame}
+
+\begin{frame}
+	\pgfimage[width=.8\textwidth]{edmontonMapPPSF.png}
+\end{frame}
+
+\begin{frame}
+	\frametitle{Policy speculation}
+	\begin{itemize}
+		\item Missing middle is missing for a reason
+		\item Incumbent utility plausibly \emph{convex} in permitted density
+			\begin{itemize}
+				\item Status quo great
+				\item Moderate densification
+					\begin{itemize}
+						\item Messes up amenity
+						\item Adds little option value
+					\end{itemize}
+				\item Conditional on sell out want more
+			\end{itemize}
+		\item Maybe most efficient to upzone affluent areas:
+			\begin{itemize}
+				\item Sequentially for infrastructure rationalization
+				\item Dramatically or not at all
+			\end{itemize}
+	\end{itemize}
+\end{frame}
+
+
+\end{document}
 
 \begin{frame}
 	\frametitle{Econometric issues}
 	\begin{itemize}
-		\item We would like to do a horse race:
+		\item We might like to do a horse race:
 			\begin{itemize}
 				\item Reg lot-level infill takeup on local price, + (puzzle)
 				\item Add local price elasticity, price coef $\rightarrow 0$ (resolution)
 			\end{itemize}
-		\item Excuse for coming results: 
+		\item Why estimate just price level effect?
 			\begin{itemize}
 				\item Local price level better estimated than elasticity
 				\item Cor(level, elasticity) in Greater Vancouver 
@@ -518,29 +764,6 @@ for higher density redevelopment if it were enabled.\end{tiny}
 			\end{itemize}
 	\end{itemize}
 \end{frame}
-
-\begin{frame}
-	\frametitle{Data Sources}
-	\begin{footnotesize}
-	\begin{tabular}{llll}
-	\hline
-	City & Subject & Data Source & Coverage/Use \\
-	\hline \hline
-	Vancouver & Building Permits by  & City of Vancouver & 2019-2025 (laneway and duplex era)\\
-	& &  & 2024-2025 (laneway, duplex, and multiplex era)\\
-	Vancouver & Zoning & City of Vancouver & Current R1-1 zones  \\
-	Vancouver & Transactions & B.C. Assessment & 2017-2019 for baseline price and elasticities \\
-	Vancouver & Home and lot Characteristics & B.C. Assessment & All \\
-	\hline
-	Minneapolis & Building permit  & City of Minneapolis & 2020-2025 (post-policy)\\
-	Minneapolis & Zoning & City of Minneapolis & Interior 1,2, and 3 zones\\
-	Minneapolis & Transactions & Attom & 2016-2020 \\
-	Minneapolis & Home and lot Characteristics & Attom\\
-	\hline
-	\end{tabular}
-	\end{footnotesize}
-\end{frame}
-
 
 \begin{frame}
 \frametitle{Is it true that $p_{s\theta}>0$ ?}
