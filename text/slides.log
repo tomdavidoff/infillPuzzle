@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.12.7)  8 DEC 2026 18:45
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.12.7)  8 DEC 2026 18:52
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -1326,113 +1326,115 @@ Overfull \vbox (50.18683pt too high) detected at line 147
 
  <./creaSegment.png>] [10
 
-] [11
+ <./gvrBenchmarkEastWest.png (PNG copy)>] [11
 
 ]
-LaTeX Font Info:    Trying to load font information for U+msa on input line 219
-.
+[12
 
-(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsa.fd
+]
+LaTeX Font Info:    Trying to load font information for U+msa on input line 224
+.
+ (/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsa.fd
 File: umsa.fd 2013/01/14 v3.01 AMS symbols A
 )
-LaTeX Font Info:    Trying to load font information for U+msb on input line 219
+LaTeX Font Info:    Trying to load font information for U+msb on input line 224
 .
 
 (/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd
 File: umsb.fd 2013/01/14 v3.01 AMS symbols B
 )
 LaTeX Font Info:    Trying to load font information for OT1+mathkerncmss on inp
-ut line 219.
+ut line 224.
 
 (/usr/share/texlive/texmf-dist/tex/latex/sansmathaccent/ot1mathkerncmss.fd
 File: ot1mathkerncmss.fd 2020/01/31 Fontinst v1.933 font definitions for OT1/ma
 thkerncmss.
 )
-[12
+[13
 
-] [13
-
-]
-Overfull \vbox (28.09068pt too high) detected at line 252
- []
-
-[14
-
-] [15
+] [14
 
 ]
-Overfull \vbox (34.82141pt too high) detected at line 281
+Overfull \vbox (28.09068pt too high) detected at line 257
  []
 
-[16
+[15
 
- <./bidRentModel.png>]
-Overfull \hbox (93.18776pt too wide) in paragraph at lines 298--298
-[][] 
+] [16
+
+]
+Overfull \vbox (34.82141pt too high) detected at line 286
  []
 
 [17
 
-] (./sumStats.tex)
-Overfull \vbox (56.70216pt too high) detected at line 305
+ <./bidRentModel.png>]
+Overfull \hbox (93.18776pt too wide) in paragraph at lines 303--303
+[][] 
  []
 
 [18
+
+] (./sumStats.tex)
+Overfull \vbox (56.70216pt too high) detected at line 310
+ []
+
+[19
 
 ]
 pdfTeX warning (ext4): destination with the same identifier (name{sumStats:fsr}
 ) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.323 \end{frame}
-                  [19
+l.328 \end{frame}
+                  [20
 
 ] (./ppsfElasticityByType.tex)
-Overfull \vbox (43.58495pt too high) detected at line 331
+Overfull \vbox (43.58495pt too high) detected at line 336
  []
 
-[20
-
-] [21
+[21
 
 ] [22
 
- <./multiplexShareByWidth.png>] [23
+] [23
 
-] [24
+ <./multiplexShareByWidth.png>] [24
+
+] [25
 
  <./elasPpsfTract.png>]
 (./elasLotCor.tex)
-Overfull \hbox (2.60045pt too wide) in paragraph at lines 2--390
+Overfull \hbox (2.60045pt too wide) in paragraph at lines 2--395
 [][] 
- []
-
-[25
-
-]
-Overfull \vbox (12.13898pt too high) detected at line 395
  []
 
 [26
 
- <./permitTrends.png>] [27
+]
+Overfull \vbox (12.13898pt too high) detected at line 400
+ []
 
-] [28
+[27
+
+ <./permitTrends.png>] [28
+
+] [29
 
  <./eventStudyPpsfQuarterly.png>]
-(./logitDiDTable.tex) [29
+(./logitDiDTable.tex) [30
 
-] (./shareDiDTable.tex) [30
-
-] [31
+] (./shareDiDTable.tex) [31
 
 ] [32
 
 ] [33
 
- <./edmontonPermitMap.png>] [34
+] [34
 
- <./edmontonMapPPSF.png>] [35
+ <./edmontonPermitMap.png>] [35
+
+ <./edmontonMapPPSF.png>] [36
 
 ]
 \tf@nav=\write7
@@ -1460,10 +1462,10 @@ Package logreq Info: Writing requests to 'slides.run.xml'.
 
  ) 
 Here is how much of TeX's memory you used:
- 32786 strings out of 474222
- 657007 string characters out of 5748733
+ 32791 strings out of 474222
+ 657062 string characters out of 5748733
  1950975 words of memory out of 5000000
- 54311 multiletter control sequences out of 15000+600000
+ 54313 multiletter control sequences out of 15000+600000
  576659 words of font info for 101 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  128i,17n,123p,1873b,1397s stack positions out of 10000i,1000n,20000p,200000b,200000s
@@ -1492,10 +1494,10 @@ are/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmtt10.pfb></usr/share/te
 xmf/fonts/type1/public/cm-super/sfss0600.pfb></usr/share/texmf/fonts/type1/publ
 ic/cm-super/sfss0900.pfb></usr/share/texmf/fonts/type1/public/cm-super/sfss1000
 .pfb></usr/share/texmf/fonts/type1/public/cm-super/sfss1095.pfb>
-Output written on slides.pdf (35 pages, 19148170 bytes).
+Output written on slides.pdf (36 pages, 19211332 bytes).
 PDF statistics:
- 350 PDF objects out of 1000 (max. 8388607)
- 250 compressed objects within 3 object streams
- 83 named destinations out of 1000 (max. 500000)
- 93 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 357 PDF objects out of 1000 (max. 8388607)
+ 255 compressed objects within 3 object streams
+ 85 named destinations out of 1000 (max. 500000)
+ 98 words of extra memory for PDF output out of 10000 (max. 10000000)
 

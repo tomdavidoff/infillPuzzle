@@ -222,7 +222,7 @@ East/West 2x2: DiD 0.028 (0.164) vs R1-1 0.25 (0.063). East RT duplex share fall
 Tract event study: pre-trend p = 0.013, 2026 coefficient dropped (1 permit). HonestDiD not run (meaningless at N = 55).
 Open: whether any RT zones changed rules in Oct 2023 (RT-7 has 5 post-reform multiplexes) — needs policy doc from Tom.
 
-## gvrBenchmarkEastWest.png (figure, 12/08/26) — CHECK
+## gvrBenchmarkEastWest.png, gvrBenchmarkEastWestRatio.png (figures, 12/08/26) — CHECK
 October MLS HPI benchmark price, single-family detached, GVR areas Vancouver East / Vancouver West, 2012-2026. Published
 rows typed from six October stats packages (2025, 2026 from members.gvrealtors.ca; 2017, 2018, 2019, 2021 from
 realestatenorthshore.com mirrors). Other years implied from a release's 1/3/5/10-yr % change (shortest horizon), in that

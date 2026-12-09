@@ -54,3 +54,13 @@ legend("bottomright", c("Vancouver West", "Vancouver East", "published", "implie
        col = c(cols["West"], cols["East"], "grey30", "grey30"), lty = c(1, 1, NA, NA),
        pch = c(NA, NA, 19, 1), lwd = 2.5, bty = "n")
 dev.off()
+
+png("text/gvrBenchmarkEastWestRatio.png", width = 1100, height = 700, res = 130)
+par(mar = c(3, 4.5, 1, 1))
+pubR <- w$h_East == 0 & w$h_West == 0
+plot(w$year, w$ratioWE, type = "l", lwd = 2.5, col = "grey20", xlab = "",
+     ylab = "West / East October benchmark price", ylim = c(1, 2.6), las = 1, bty = "l")
+points(w$year, w$ratioWE, pch = ifelse(pubR, 19, 1), col = "grey20")
+legend("bottomleft", c("both published", "implied from % change"), pch = c(19, 1),
+       col = "grey20", bty = "n")
+dev.off()
