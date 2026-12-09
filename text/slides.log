@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.12.7)  8 DEC 2026 12:37
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.12.7)  8 DEC 2026 18:45
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -1260,12 +1260,8 @@ Package biblatex Info: Automatic encoding selection.
 \openout5 = `slides.bcf'.
 
 Package biblatex Info: Trying to load bibliographic data...
-
-
-Package biblatex Warning: File 'slides.bbl' is wrong format version - expected 
-3.2.
-
 Package biblatex Info: ... file 'slides.bbl' found.
+
 (./slides.bbl)
 Package biblatex Info: Reference section=0 on input line 28.
 Package biblatex Info: Reference segment=0 on input line 28.
@@ -1286,14 +1282,7 @@ LaTeX Font Info:    Trying to load font information for TS1+cmss on input line
 
 (/usr/share/texlive/texmf-dist/tex/latex/base/ts1cmss.fd
 File: ts1cmss.fd 2023/04/13 v2.5m Standard LaTeX font definitions
-)
-
-LaTeX Warning: Citation 'HsiehMoretti' on page 2 undefined on input line 59.
-
-
-LaTeX Warning: Citation 'bruecknerSingh' on page 2 undefined on input line 59.
-
-[2
+) [2
 
 {/usr/share/texmf/fonts/enc/dvips/cm-super/cm-super-ts1.enc}]
 Overfull \vbox (0.53873pt too high) detected at line 64
@@ -1324,114 +1313,126 @@ Overfull \vbox (8.37967pt too high) detected at line 124
 
 ] [8
 
-] [9
+]
+Overfull \hbox (33.52382pt too wide) in paragraph at lines 147--147
+[][]  
+ []
 
-] [10
+
+Overfull \vbox (50.18683pt too high) detected at line 147
+ []
+
+[9
+
+ <./creaSegment.png>] [10
+
+] [11
 
 ]
-LaTeX Font Info:    Trying to load font information for U+msa on input line 214
+LaTeX Font Info:    Trying to load font information for U+msa on input line 219
 .
- (/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsa.fd
+
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsa.fd
 File: umsa.fd 2013/01/14 v3.01 AMS symbols A
 )
-LaTeX Font Info:    Trying to load font information for U+msb on input line 214
+LaTeX Font Info:    Trying to load font information for U+msb on input line 219
 .
 
 (/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd
 File: umsb.fd 2013/01/14 v3.01 AMS symbols B
 )
 LaTeX Font Info:    Trying to load font information for OT1+mathkerncmss on inp
-ut line 214.
+ut line 219.
 
 (/usr/share/texlive/texmf-dist/tex/latex/sansmathaccent/ot1mathkerncmss.fd
 File: ot1mathkerncmss.fd 2020/01/31 Fontinst v1.933 font definitions for OT1/ma
 thkerncmss.
 )
-[11
+[12
 
-] [12
-
-]
-Overfull \vbox (28.09068pt too high) detected at line 247
- []
-
-[13
-
-] [14
+] [13
 
 ]
-Overfull \vbox (34.82141pt too high) detected at line 276
+Overfull \vbox (28.09068pt too high) detected at line 252
  []
 
-[15
+[14
 
- <./bidRentModel.png>]
-Overfull \hbox (93.18776pt too wide) in paragraph at lines 293--293
-[][] 
+] [15
+
+]
+Overfull \vbox (34.82141pt too high) detected at line 281
  []
 
 [16
 
-] (./sumStats.tex)
-Overfull \vbox (56.70216pt too high) detected at line 300
+ <./bidRentModel.png>]
+Overfull \hbox (93.18776pt too wide) in paragraph at lines 298--298
+[][] 
  []
 
 [17
+
+] (./sumStats.tex)
+Overfull \vbox (56.70216pt too high) detected at line 305
+ []
+
+[18
 
 ]
 pdfTeX warning (ext4): destination with the same identifier (name{sumStats:fsr}
 ) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.318 \end{frame}
-                  [18
+l.323 \end{frame}
+                  [19
 
 ] (./ppsfElasticityByType.tex)
-Overfull \vbox (43.58495pt too high) detected at line 326
+Overfull \vbox (43.58495pt too high) detected at line 331
  []
 
-[19
-
-] [20
+[20
 
 ] [21
 
- <./multiplexShareByWidth.png>] [22
+] [22
 
-] [23
+ <./multiplexShareByWidth.png>] [23
+
+] [24
 
  <./elasPpsfTract.png>]
 (./elasLotCor.tex)
-Overfull \hbox (2.60045pt too wide) in paragraph at lines 2--385
+Overfull \hbox (2.60045pt too wide) in paragraph at lines 2--390
 [][] 
- []
-
-[24
-
-]
-Overfull \vbox (12.13898pt too high) detected at line 390
  []
 
 [25
 
- <./permitTrends.png>] [26
+]
+Overfull \vbox (12.13898pt too high) detected at line 395
+ []
 
-] [27
+[26
+
+ <./permitTrends.png>] [27
+
+] [28
 
  <./eventStudyPpsfQuarterly.png>]
-(./logitDiDTable.tex) [28
+(./logitDiDTable.tex) [29
 
-] (./shareDiDTable.tex) [29
-
-] [30
+] (./shareDiDTable.tex) [30
 
 ] [31
 
 ] [32
 
- <./edmontonPermitMap.png>] [33
+] [33
 
- <./edmontonMapPPSF.png>] [34
+ <./edmontonPermitMap.png>] [34
+
+ <./edmontonMapPPSF.png>] [35
 
 ]
 \tf@nav=\write7
@@ -1450,51 +1451,51 @@ L3 programming layer <2024-01-22>
  ***********
 
 
-LaTeX Warning: There were undefined references.
-
-
 LaTeX Warning: There were multiply-defined labels.
 
 Package rerunfilecheck Info: File `slides.out' has not changed.
 (rerunfilecheck)             Checksum: D41D8CD98F00B204E9800998ECF8427E;0.
-
-Package biblatex Warning: Please (re)run Biber on the file:
-(biblatex)                slides
-(biblatex)                and rerun LaTeX afterwards.
-
 Package logreq Info: Writing requests to 'slides.run.xml'.
 \openout1 = `slides.run.xml'.
 
  ) 
 Here is how much of TeX's memory you used:
- 32766 strings out of 474222
- 656744 string characters out of 5748733
+ 32786 strings out of 474222
+ 657007 string characters out of 5748733
  1950975 words of memory out of 5000000
- 54296 multiletter control sequences out of 15000+600000
+ 54311 multiletter control sequences out of 15000+600000
  576659 words of font info for 101 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 128i,17n,123p,1873b,1189s stack positions out of 10000i,1000n,20000p,200000b,200000s
-</usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmex10.pfb></us
-r/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb></usr/shar
-e/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi6.pfb></usr/share/texli
-ve/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi8.pfb></usr/share/texlive/texm
-f-dist/fonts/type1/public/amsfonts/cm/cmss10.pfb></usr/share/texlive/texmf-dist
-/fonts/type1/public/amsfonts/cm/cmss8.pfb></usr/share/texlive/texmf-dist/fonts/
-type1/public/amsfonts/cm/cmss9.pfb></usr/share/texlive/texmf-dist/fonts/type1/p
-ublic/amsfonts/cm/cmssbx10.pfb></usr/share/texlive/texmf-dist/fonts/type1/publi
-c/amsfonts/cm/cmssi10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/ams
-fonts/cm/cmssi8.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/
-cm/cmssi9.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cms
-y10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy5.pfb
-></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy6.pfb></usr/
-share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmtt10.pfb></usr/share/
-texmf/fonts/type1/public/cm-super/sfss0600.pfb></usr/share/texmf/fonts/type1/pu
-blic/cm-super/sfss0900.pfb></usr/share/texmf/fonts/type1/public/cm-super/sfss10
-00.pfb></usr/share/texmf/fonts/type1/public/cm-super/sfss1095.pfb>
-Output written on slides.pdf (34 pages, 19005855 bytes).
+ 128i,17n,123p,1873b,1397s stack positions out of 10000i,1000n,20000p,200000b,200000s
+
+pdfTeX warning (dest): name{cite.0@bruecknerSingh} has been referenced but does
+ not exist, replaced by a fixed one
+
+
+pdfTeX warning (dest): name{cite.0@HsiehMoretti} has been referenced but does n
+ot exist, replaced by a fixed one
+
+</usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmex10.pfb></usr/
+share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb></usr/share/
+texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi6.pfb></usr/share/texlive
+/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi8.pfb></usr/share/texlive/texmf-
+dist/fonts/type1/public/amsfonts/cm/cmss10.pfb></usr/share/texlive/texmf-dist/f
+onts/type1/public/amsfonts/cm/cmss8.pfb></usr/share/texlive/texmf-dist/fonts/ty
+pe1/public/amsfonts/cm/cmss9.pfb></usr/share/texlive/texmf-dist/fonts/type1/pub
+lic/amsfonts/cm/cmssbx10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/
+amsfonts/cm/cmssi10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfo
+nts/cm/cmssi8.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm
+/cmssi9.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy1
+0.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy5.pfb><
+/usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy6.pfb></usr/sh
+are/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmtt10.pfb></usr/share/te
+xmf/fonts/type1/public/cm-super/sfss0600.pfb></usr/share/texmf/fonts/type1/publ
+ic/cm-super/sfss0900.pfb></usr/share/texmf/fonts/type1/public/cm-super/sfss1000
+.pfb></usr/share/texmf/fonts/type1/public/cm-super/sfss1095.pfb>
+Output written on slides.pdf (35 pages, 19148170 bytes).
 PDF statistics:
- 339 PDF objects out of 1000 (max. 8388607)
- 242 compressed objects within 3 object streams
- 79 named destinations out of 1000 (max. 500000)
- 88 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 350 PDF objects out of 1000 (max. 8388607)
+ 250 compressed objects within 3 object streams
+ 83 named destinations out of 1000 (max. 500000)
+ 93 words of extra memory for PDF output out of 10000 (max. 10000000)
 
